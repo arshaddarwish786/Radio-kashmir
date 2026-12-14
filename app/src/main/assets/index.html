@@ -103,21 +103,20 @@ body.has-bar{padding-bottom:110px}
   </form>
 
   <h2>On FM in the Valley</h2>
-  <p class="note" style="margin-top:4px">These stations broadcast from the Valley but have no public internet stream. Tune them on a radio set.</p>
+  <p class="note" style="margin-top:4px">These cannot be played in this app, as no stream link has been found for them yet. Tune them on a radio set.</p>
   <div class="fm">
     <div><span>Akashvani Srinagar<small>Kashmiri · Urdu</small></span><b>MW 1116</b></div>
     <div><span>Akashvani Srinagar FM<small>Rainbow & local shows</small></span><b>102.6 · 103.5</b></div>
     <div><span>Akashvani Uri<small>Kashmiri · Pahari · Gojri</small></span><b>100.1</b></div>
     <div><span>Radio Baramulla<small>Kanth Bagh, Baramulla</small></span><b>89.6</b></div>
     <div><span>Radio Uri<small>Pahadon ki Dhun</small></span><b>90.0</b></div>
-    <div><span>Radio Chinar<small>Sopore · Bandipora · Baramulla</small></span><b>90.4</b></div>
     <div><span>Radio Kupwara<small>Kupwara</small></span><b>89.6</b></div>
     <div><span>Shina Gilgit Radio<small>Gurez ki Dhadkan</small></span><b>88.8</b></div>
     <div><span>Radio Kangan<small>Wussan, Ganderbal</small></span><b>88.4</b></div>
     <div><span>Radio Raabta<small>Anantnag · Pulwama · Kulgam</small></span><b>90.8</b></div>
     <div><span>Paigam-e-Shopian<small>Shopian</small></span><b>89.6</b></div>
   </div>
-  <p class="note">Streams from Prasar Bharati. Updated 19 Nov 2026.</p>
+  <p class="note">Updated 14 Dec 2026.</p>
 </div>
 <div class="bar" id="bar" hidden>
   <div class="t"><b id="barName"></b><span id="barState"></span></div>
@@ -128,7 +127,8 @@ body.has-bar{padding-bottom:110px}
 
 <script>
 const LIVE=[
- {id:"srinagar",n:"Radio Kashmir Srinagar",l:"Akashvani Srinagar · Kashmiri · Urdu",u:"https://radio.wavespb.com/live/01e2be674a0543a6/01e2be674a0543a6.m3u8"}
+ {id:"srinagar",n:"Radio Kashmir Srinagar",l:"Akashvani Srinagar · Kashmiri · Urdu",u:"https://radio.wavespb.com/live/01e2be674a0543a6/01e2be674a0543a6.m3u8"},
+ {id:"chinar",n:"Radio Chinar 90.4",l:"Sopore · Bandipora · Baramulla",u:"https://d3413g2ooyoexr.cloudfront.net/radiochinar.m3u8"}
 ];
 const store={get(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
 let favs=new Set(store.get("wadi-favs",[])), last=store.get("wadi-last",null), mine=store.get("wadi-mine",[]);
